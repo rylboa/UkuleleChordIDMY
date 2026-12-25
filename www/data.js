@@ -225,8 +225,8 @@ const POPMELAYU = [
 ];
 
 YOUTUBE_HITS.push(...POPMELAYU);
-
-const TONGKRONGAN = [
+//Tongkrongan
+YOUTUBE_HITS.push(
 ["Kemesraan","Iwan Fals","Tongkrongan","C G Am Em F C Dm G"],
 ["Bento","Iwan Fals","Tongkrongan","C G Am Em F C G"],
 ["Bongkar","Iwan Fals","Tongkrongan","Am Em F G Am"],
@@ -271,10 +271,9 @@ const TONGKRONGAN = [
 ["Dan","Sheila On 7","Tongkrongan","C G Am F"],
 ["J.A.P","Sheila On 7","Tongkrongan","C Am F G"],
 ["Melompat Lebih Tinggi","Sheila On 7","Tongkrongan","C G F G C"]
-];
-YOUTUBE_HITS.push(...TONGKRONGAN);
-
-const TIMUR = [
+);
+//Timur
+YOUTUBE_HITS.push(
 ["Tabola Bale","Silet Open Up","Timur","Am F C G"],
 ["Stecu Stecu","Faris Adam","Timur","C G Am F"],
 ["Orang Baru Lebe Gacor","Ecko Show","Timur","Am F C G"],
@@ -319,5 +318,4 @@ const TIMUR = [
 ["Apuse","Lagu Daerah Papua","Timur","C Am F G C"],
 ["Sajojo","Lagu Daerah Papua","Timur","C F G C"],
 ["Rasa Sayange","Lagu Daerah Maluku","Timur","C G C F G C"]
-];
-YOUTUBE_HITS.push(...TIMUR);
+);
